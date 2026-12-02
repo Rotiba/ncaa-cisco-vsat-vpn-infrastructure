@@ -144,38 +144,61 @@ The reconstructed security design will cover:
 
 No production credentials, encryption keys or confidential network configurations are included.
 
-## 11. Planned Repository Structure
+## 11. Repository Structure
 
 ```text
 ncaa-cisco-vsat-vpn-infrastructure/
 |
 |-- README.md
 |-- LICENSE
-|-- architecture/
+|
 |-- routers/
-|-- vpn/
+|   |-- cisco-2911-router-configuration.cfg
+|
 |-- switches/
+|   |-- cisco-lan-switch-template.cfg
+|
 |-- vsat/
-|-- automation/
+|   |-- vsat-connectivity-and-optimisation.md
+|
 |-- testing/
-|-- documentation/
+    |-- network-troubleshooting-and-validation.md
 ```
 
-## 12. Portfolio Development Roadmap
+### Technical Documentation
+
+| Component | Configuration and Documentation |
+|---|---|
+| Cisco 2911 Routers and IPsec VPN | [Router Configuration](routers/cisco-2911-router-configuration.cfg) |
+| LAN Switching | [Switch Configuration](switches/cisco-lan-switch-template.cfg) |
+| VSAT Connectivity | [VSAT Technical Documentation](vsat/vsat-connectivity-and-optimisation.md) |
+| Troubleshooting and Validation | [Network Troubleshooting Guide](testing/network-troubleshooting-and-validation.md) |
+
+
+## 12. Portfolio Development Status
 
 - [x] Repository creation
-- [x] Project overview
+- [x] Professional project documentation
 - [x] Reference network architecture
 - [x] Reference IP addressing scheme
-- [ ] Lagos headquarters router configuration
-- [ ] Regional office router configurations
-- [ ] IPsec VPN configuration
-- [ ] LAN switch configuration
-- [ ] VSAT connectivity documentation
-- [ ] JSON infrastructure inventory
-- [ ] Network troubleshooting guide
-- [ ] Laboratory validation
-- [ ] Modern infrastructure recommendations
+- [x] Consolidated Cisco 2911 router configuration
+- [x] Headquarters IPsec VPN configuration
+- [x] Regional IPsec VPN configuration template
+- [x] Standardised Cisco LAN switch configuration
+- [x] VSAT connectivity and optimisation documentation
+- [x] Network troubleshooting and validation guide
+- [x] Modern infrastructure recommendations
+- [ ] Laboratory validation of reconstructed configurations
+
+### Project Status
+
+Original commercial engineering project: 2023.
+
+Technical portfolio documentation: 2026.
+
+Reference configuration documentation: Complete.
+
+Laboratory validation: Pending.
 
 ## 13. Modern Infrastructure Recommendations
 
@@ -187,7 +210,6 @@ A modern implementation could evaluate:
 - IKEv2-based IPsec VPN.
 - Software-Defined WAN (SD-WAN).
 - Centralised network monitoring.
-- Automated configuration management.
 - Multiple WAN connections for resilience.
 - Modern encryption and authentication standards.
 
@@ -224,7 +246,6 @@ Ulster University, United Kingdom
 - Network Security
 - Telecommunications
 - Cloud Infrastructure
-- Network Automation
 - SD-WAN
 - Cybersecurity
 
